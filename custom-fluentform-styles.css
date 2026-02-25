@@ -1,0 +1,194 @@
+Siehe auch https://formstyler.com
+
+https://wpmanageninja.com/support-tickets/#/ticket/38016/view
+https://oxygen4fun.supadezign.com/tutorials/how-to-style-a-fluent-forms-form/
+https://gist.github.com/zephyrmike/c817e5e8ec220bc68e2bae8166074eaa (Mike Oliver)
+
+Supa Mike:
+/* FF Fonts for buttons, inputs, labels, placeholders */
+.fluentform,
+.fluentform button,
+.fluentform input,
+.fluentform textarea,
+.fluentform label {
+	font-weight: 400 !important;
+	color: var(--contrast-3);
+}
+
+/* FF Input Fields */
+.ff-el-form-control {
+	padding: 20px;
+	border: none;
+	background-color: whitesmoke;
+	text-transform: uppercase;
+	font-weight: 600;
+	font-size: 14px;
+	letter-spacing: 1.2px;
+	transition: 0.3s ease background, color;
+	color: black;
+	border-radius: 0;
+	resize: none;
+}
+
+/* FF Focus Fields */
+.ff-el-form-control:focus {
+	color: red;
+	background-color : black;
+	border: none;
+	outline: 0;
+	-webkit-box-shadow: none;
+	box-shadow: none
+}
+.ff-el-form-control::placeholder {
+	color: black
+}
+.ff-el-form-control:focus::placeholder {
+	color: white
+}
+
+/* FF Submit Buttons */
+.ff-btn {
+	border-radius: 0;
+	border: none;
+}
+.ff-btn:focus,
+.ff-btn:hover {
+	box-shadow: none;
+	opacity: 1;
+}
+.ff-btn-submit {
+	background-color: red !important;
+	color: white  !important;
+	text-transform: uppercase  !important;
+	font-weight: 600  !important;
+	font-size: 14px  !important;
+	letter-spacing: 1.2px  !important;
+	padding: 20px  !important;
+	transition: 0.4s ease background;
+	width: 100%
+}
+.ff-btn-submit:hover {
+	background-color: black
+}
+
+WPManageNija:
+
+/* FLUENT FORMS Global CSS */
+
+/* FF BUTTON active & hover */
+.ff-btn-submit{
+	background-color: white !important;
+	color: black  !important;
+	font-size: 20px !important;
+	font-weight: 400 !important;
+	border-color: red !important;
+	border-width: 5px !important;	
+}
+.ff-btn-submit:hover{
+	background-color: green !important;
+	color: white  !important;
+	border-color: yellow !important;
+	border-width: 5px !important;
+}
+
+/* FF Label Text */ 
+.ff-el-input--label
+{
+	color: yellow !important;
+}
+
+/* FF Field Groups */ 
+.ff-el-group
+{
+	background-color:green !important;
+	padding: 10px !important;
+}
+
+/* FF Fields */ 
+.ff-el-form-control {
+	color: white !important;
+	background-color: blueviolet !important;
+		border-color: black !important;
+}
+
+/* FF Fields Placeholder */
+.fluentform .ff-el-form-control::placeholder
+{
+	color: white;
+}
+
+/* dropdown field */
+.iti--allow-dropdown input, .iti--allow-dropdown input[type="tel"]{
+	padding-left: 60px !important;
+	color:transparent; 
+}
+
+/* phone field margin */
+.fluentform .ff-el-phone { 
+padding-left: 40px !important; 
+}
+/* hide phone placeholder */
+.ff-el-phone::placeholder {
+color: transparent !important;
+}
+
+/* FF prev-next buttons START */
+.step-nav.ff_step_nav_last{
+text-align: center;
+}
+.ff-btn-prev{
+	margin-right: 20px;
+}
+.ff-btn-next{
+	float: none !important;
+    margin-left: 20px;
+}
+.ff_columns_total_2 .ff-btn-prev{
+    float: left;
+}
+@media only screen and (max-width: 560px){
+    .ff_columns_total_2 .ff-btn-prev{
+        float: none;
+        margin-bottom: 20px;
+    }
+
+}
+/* FF prev-next buttons END */
+
+/* STEP-titles */
+.fluentform .ff-el-tooltip svg
+{
+	fill:white;
+}
+
+.fluentform .ff-step-titles li 
+{color:var(--base)  !important;}
+
+.fluentform .ff-step-titles li.ff_active:before
+{background-color:var(--accent)  !important;}
+
+.fluentform .ff-step-titles li:before
+{color:var(--base)  !important;
+background-color:var(--accent)  !important;}
+
+.fluentform .ff-step-titles li.ff_active:after,
+.fluentform .ff-step-titles li.ff_completed:after 
+{
+background-color:var(--base)  !important;}
+
+.fluentform .ff-step-titles li::after
+{
+	background-color:var(--base) !important;
+}
+
+/* CHECKBOXES with IMAGES */
+
+
+.fluentform .ff-el-group.ff_list_buttons .ff-el-form-check.ff_item_selected label>span {
+    background-color: #C0A659 !important;
+    border-color: #C0A659 !important;
+    box-shadow: -1px 0 0 0 #c0a659;
+}
+.fluentform .ff-el-group.ff_list_buttons .ff-el-form-check.ff-el-image-holder.ff_item_selected {
+    border-color: #C0A659 !important;
+}
